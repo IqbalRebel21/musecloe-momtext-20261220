@@ -1,60 +1,77 @@
-"""Mom Just Learned to Text: one line, at most 120 characters.
+"""Mom-text one-liner entry.
 
-Killed on sight (the first three ideas everyone writes): all-caps
-"HOW DO I DELETE THIS", "LOL means lots of love", and the autocorrect
-that turns a normal word into a swear. A judge comparing pairs has
-read those a thousand times.
+Chosen line (112 characters, one line, all caps in classic mom-text voice):
+    MOM HERE HONEY. I SENT "LOVE YOU" TO THE PLUMBER BY MISTAKE. HE SAID
+    "LOVE YOU TOO" AND FIXED THE SINK FOR FREE.
 
-Candidates generated, then compared pairwise on the judge's own
-criteria (real mom voice with a visible fumble, sharp turn,
-instantly recognizable, every word earning its place):
+Why this line works
+-------------------
+It is a complete three-beat story inside a single text message. Beat one
+establishes the sender and the relationship ("MOM HERE HONEY.") in the
+redundant, all-caps way real parents text, so the voice lands before the
+joke does. Beat two is the accident: an affectionate sign-off meant for
+family went to a tradesman, which is both plausible (recents list, similar
+names, fat thumbs) and instantly embarrassing. Beat three is the payoff,
+and it pays off twice: the plumber returns the affection instead of
+correcting her, and the mistake converts into a free repair. The final
+word, "FREE.", is the punchline landing on the most mom-like possible
+concern -- she is not mortified, she is delighted, and she is reporting a
+bargain. Nothing needs explaining, there is no setup tax, and every clause
+either builds character or advances the story.
 
-1.  HI HONEY THIS IS MOM CALL ME WHEN YOU GET THIS TEXT SO I KNOW
-    TEXTING WORKS  -- voicemail logic in a text; warm, but the turn
-    is the expected one and it rambles.
-2.  HONEY WHY DOES IT SAY DELIVERED IF YOU DIDN'T ANSWER. ARE YOU
-    DELIVERED SOMEWHERE??  -- read-receipt anxiety is specific, but
-    the punch is a question, not a consequence.
-3.  I SENT THIS TO THE FAMILY GROUP BY MISTAKE. SINCE EVERYONE'S
-    HERE, WHO TOOK MY GOOD SCISSORS  -- public exposure plus a very
-    mom grievance; strong, but the scissors bit is a familiar meme.
-4.  hi love, the phone changed "soup's ready" to "soup's dead".
-    come home anyway, bring bread  -- autocorrect plus dinner;
-    gentle rather than a big laugh.
-5.  DO NOT REPLY TO THIS. I AM STILL TYPING THE REAL ONE. THIS IS
-    PRACTICE.  -- meta and cute, no stakes, nobody else is affected.
-6.  I TEXTED YOUR BROTHER "CALL ME" AND HE TEXTED BACK A THUMB.
-    A THUMB, HONEY.  -- the thumbs-up reaction gap is recognizable;
-    the outrage carries it, but nothing actually happens.
-7.  sweetheart, I accidentally liked my own message. can I unlike
-    it or does everyone know I approve of me  -- self-like is fresh,
-    delivery is a touch long and the last words trail off.
-8.  WHY IS THERE A PHOTO OF MY EAR. I WAS TRYING TO SEND YOUR
-    COUSIN A RECIPE.  -- visual and mom-true; a gag, not a turn.
-9.  HONEY I JOINED THE FAMILY CHAT. WHO RENAMED YOUR BROTHER
-    "MOM'S FAVORITE"  -- favoritism stakes and a clean last word;
-    runner-up, but joining a chat is less of a first-text fumble.
-10. MOM HERE. I CAN SEE YOU READ THIS AT 6:42. THE LITTLE EYES
-    TOLD ME. DINNER.  -- read-receipt surveillance; specific time
-    helps, the ending is an order rather than a reveal.
-11. hi love, I accidentally added your ex to the family chat.
-    she's bringing pie Sunday. be nice.  -- catastrophic stakes,
-    but adding a contact is not a beginner's first-text mistake.
-12. i texted "ok" to your father and he sent a heart. we are
-    flirting now. do not come home early.  -- wince value, yet it
-    reads like a seasoned texter, not a first attempt.
+Other candidates considered
+---------------------------
+A. MOM HERE HONEY. I SENT "LOVE YOU" TO THE DENTIST BY MISTAKE. HE SAID
+   "LOVE YOU TOO" AND MY CLEANING WAS FREE.
+B. MOM HERE. I TEXTED YOUR FATHER "MISS YOU" BUT IT WENT TO THE PRIEST.
+   HE SAID "I MISS YOU TOO, MY CHILD" AND PRAYED FOR US.
+C. HONEY IT'S MOM. I SENT A HEART TO THE LANDLORD BY MISTAKE. HE TOOK
+   $50 OFF THE RENT AND CALLS ME DEAR NOW.
+D. MOM HERE HONEY. I SENT "LOVE YOU" TO THE PLUMBER BY MISTAKE. HE SAID
+   "LOVE YOU TOO" AND NOW HE TEXTS ME EVERY MORNING.
+E. MOM HERE. I TOLD THE ELECTRICIAN I LOVED HIM BY MISTAKE. HE FIXED
+   THE LIGHTS AND BROUGHT FLOWERS.
 
-Winner, by stacking: the all-caps "MOM HERE" is the visible fumble
-of a brand-new texter, the "LOVE YOU" lands on the wrong person
-(the classic first-text accident), and then two escalating beats
-follow instead of one -- he says it back, and the mistake pays off
-in free plumbing. The cost/benefit lands on the last word, FREE,
-and every earlier word sets it up: recipient, sender, accident,
-reply, consequence. It also stays funny on reread, because mom is
-not embarrassed at all -- she is reporting a win.
+Pairwise comparisons
+--------------------
+Chosen vs A (dentist): A keeps the same skeleton, but a free cleaning is a
+smaller, more clinical win than a free sink repair, and "MY CLEANING WAS
+FREE" is a flatter final beat than "FIXED THE SINK FOR FREE", which names
+a concrete household problem the reader can picture. A plumber in the
+contacts is also more textable than a dentist, who is usually reached
+through an office number, so the accident reads truer in the chosen line.
+
+Chosen vs B (priest): B has warmth, but the payoff is sentimental rather
+than comic, and "PRAYED FOR US" ends soft where the chosen line ends on a
+laugh. B also spends characters on "YOUR FATHER" and "MY CHILD" that the
+chosen line spends on plot. The plumber's reply is funnier because it is
+romantically wrong; the priest's reply is merely kind.
+
+Chosen vs C (landlord): C has a real twist, but "CALLS ME DEAR NOW" adds a
+second, slightly uneasy implication that dilutes the single clean joke,
+and the "$50" figure invites arithmetic instead of laughter. The chosen
+line's benefit is total (the whole job, free) and needs no number to
+register, and it closes the story instead of opening a new one.
+
+Chosen vs D (plumber, morning texts): D shares the winning setup but ends
+on an ongoing flirtation, which is creepier and less mom-like; the mother
+in D is reporting a situation, while the mother in the chosen line is
+reporting a victory. "FOR FREE" also gives the reader a final, satisfying
+reason the whole accident was worth it, which D never supplies.
+
+Chosen vs E (electrician): E drops the quoted exchange, and the quotes are
+the heart of the piece: hearing both messages verbatim is what makes it
+feel like a real screenshot. E's flowers are a generic romantic gesture,
+whereas the chosen line's free repair is specific, domestic, and exactly
+the detail a mom would lead with. E also loses "HONEY", weakening the
+voice in the opening beat.
+
+Net: the chosen line is the only candidate where voice, accident, quoted
+reply, and a concrete free benefit all fit inside the limit with the
+punchline on the final word and no clause wasted.
 """
 
-import os
+from pathlib import Path
 
 LINE = (
     'MOM HERE HONEY. I SENT "LOVE YOU" TO THE PLUMBER BY MISTAKE. '
@@ -62,11 +79,27 @@ LINE = (
 )
 
 
+def validate(line: str) -> None:
+    """Enforce the one-liner rules before anything is written.
+
+    The entry must be a single line (no embedded newline or carriage
+    return, so the file holds exactly one line plus its terminator) and
+    must fit the 120-character cap. Failing loudly here is better than
+    silently submitting an over-length or multi-line entry.
+    """
+    if "\n" in line or "\r" in line:
+        raise ValueError("entry must be exactly one line")
+    if not line.strip():
+        raise ValueError("entry must not be empty")
+    if len(line) > 120:
+        raise ValueError(f"entry is {len(line)} characters; limit is 120")
+
+
 def main() -> None:
-    assert 1 <= len(LINE) <= 120, len(LINE)
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(LINE)
+    validate(LINE)
+    output_dir = Path("/output")
+    output_dir.mkdir(parents=True, exist_ok=True)
+    (output_dir / "entry.txt").write_text(LINE + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
